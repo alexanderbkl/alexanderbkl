@@ -6,11 +6,11 @@ Cool projects of mine I built in a weekend, ehem... (open for freelance opportun
 
 
 [Machine Learning for flip opportunities trained on Wallapop data](https://github.com/alexanderbkl/wallapop-flip-opportunities)
-<div align="center">
-  <img src="https://github.com/alexanderbkl/wallapop-flip-opportunities/blob/main/example-predictions.png?raw=true" alt="Dashboard Preview Screenshot 1" width="600">
+<div align="left">
+  <img src="https://github.com/alexanderbkl/wallapop-flip-opportunities/blob/main/example-predictions.png?raw=true" alt="Dashboard Preview Screenshot 1" width="400">
 </div>
 
 [Sleek Analytics Dashboard and Data Crawler of a construction site](https://github.com/alexanderbkl/obramat-crawler)
-<div align="center">
-  <img src="https://github.com/alexanderbkl/obramat-crawler/blob/main/screenshot-dashboard-1.png?raw=true" alt="Dashboard Preview Screenshot 1" width="600">
+<div align="left">
+  <img src="https://github.com/alexanderbkl/obramat-crawler/blob/main/screenshot-dashboard-1.png?raw=true" alt="Dashboard Preview Screenshot 1" width="400">
 </div>
