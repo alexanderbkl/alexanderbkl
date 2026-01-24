@@ -2,7 +2,7 @@ The cake is a lie.
 
 ![](https://komarev.com/ghpvc/?username=alexanderbkl&color=lightgrey&style=for-the-badge)
 
-Cool projects of mine I built in a weekend, ehem... (open for freelance opportunities reach at abaikalov@uoc.edu):
+Cool projects of mine, reach at abaikalov@uoc.edu):
 
 
 [Machine Learning for flip opportunities trained on Wallapop data](https://github.com/alexanderbkl/wallapop-flip-opportunities)
