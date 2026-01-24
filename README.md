@@ -2,7 +2,7 @@ The cake is a lie.
 
 ![](https://komarev.com/ghpvc/?username=alexanderbkl&color=lightgrey&style=for-the-badge)
 
-Ehen... cool projects:
+Ehem... cool projects of mine:
 
 [Machine Learning for flip opportunities trained on Wallapop data](https://github.com/alexanderbkl/wallapop-flip-opportunities)
 ![preview](https://github.com/alexanderbkl/wallapop-flip-opportunities/blob/main/example-predictions.png?raw=true)
