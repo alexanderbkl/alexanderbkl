@@ -12,5 +12,5 @@ Cool projects of mine, reach at abaikalov@uoc.edu:
 
 [Sleek Analytics Dashboard and Data Crawler of a construction site](https://github.com/alexanderbkl/obramat-crawler)
 <div align="left">
-  <img src="https://github.com/alexanderbkl/obramat-crawler/blob/main/screenshot-dashboard-1.png?raw=true" alt="Dashboard Preview Screenshot 1" width="400">
+  <img src="https://github.com/alexanderbkl/obramat-crawler/blob/main/assets/screenshot-dashboard-1.png?raw=true" alt="Dashboard Preview Screenshot 1" width="400">
 </div>
