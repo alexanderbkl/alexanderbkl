@@ -14,3 +14,8 @@ Cool projects of mine, reach at abaikalov@uoc.edu:
 <div align="left">
   <img src="https://github.com/alexanderbkl/obramat-crawler/blob/main/assets/screenshot-dashboard-1.png?raw=true" alt="Dashboard Preview Screenshot 1" width="400">
 </div>
+
+[ECommerce Platform front+back](https://github.com/alexanderbkl/obramat-crawler/tree/main/frontend-client)
+<div align="left">
+  <img src="https://raw.githubusercontent.com/alexanderbkl/obramat-crawler/refs/heads/main/frontend-client/assets/frontend-1.png" alt="Dashboard Preview Screenshot 1" width="400">
+</div>
