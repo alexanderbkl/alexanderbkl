@@ -20,7 +20,7 @@
 </div>
 <br>
 
-### [Sleek Analytics Dashboard & Data Crawler](https://github.com/alexanderbkl/obramat-crawler)
+### [Analytics Dashboard & Data Crawler](https://github.com/alexanderbkl/obramat-crawler)
 *(Construction site data)*
 <div align="left">
   <a href="https://github.com/alexanderbkl/obramat-crawler">
