@@ -13,7 +13,7 @@
 
 
 ### [Agentic Social Media Management](https://github.com/alexanderbkl/agentic-smm-bot)
-*(Hossted/slef-hosted version)*
+*(hosted/self-hosted version)*
 <div align="left">
   <a href="https://github.com/alexanderbkl/agentic-smm-bot">
     <img src="https://i.ibb.co/b5JN1G79/photo-2026-12-11-16-51-38.jpg?raw=true" alt="Banner AutoSMM" width="500">
